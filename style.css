@@ -73,7 +73,7 @@ a:hover { text-decoration: underline; }
 }
 
 .map-link { margin-top: 16px; font-size: 14px; }
-.map-link a { text-decoration: underline; text-underline-offset: 3px; }
+.map-link a, .code { text-decoration: underline; text-underline-offset: 3px; }
 
 .about {
   margin-top: 64px;
@@ -84,6 +84,7 @@ a:hover { text-decoration: underline; }
 .about h2 { margin-bottom: 8px; font-size: 20px; font-weight: 600; }
 .about ul { list-style: none; font-size: 14px; }
 .about li { margin-bottom: 8px; }
+.about .code { display: inline-block; margin-top: 8px; font-size: 14px; }
 
 .bottom {
   margin-top: 64px;
